@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uganda Guide - Tourism Management System Demo</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-mountain"></i> Uganda Guide
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="templates/about.html">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#bookings">My Bookings</a></li>
+                <li><a href="#login" class="btn btn-secondary">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in-up">Discover Uganda</h1>
+            <p class="fade-in-up">The Pearl of Africa awaits your adventure. From mountain gorillas to stunning waterfalls, experience the beauty and diversity of Uganda.</p>
+            <a href="#destinations" class="cta-button fade-in-up">
+                <i class="fas fa-compass"></i> Explore Destinations
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="section-header">
+            <h2>About Uganda Guide</h2>
+            <p>Your digital companion to explore the Pearl of Africa</p>
+        </div>
+        
+        <div class="destinations-grid">
+            <div class="glass-card">
+                <div style="text-align: center;">
+                    <i class="fas fa-users glass-card-icon"></i>
+                    <h3 class="glass-card-title">Who We Are</h3>
+                    <p class="glass-card-text">Uganda Guide is a digital tourism management system designed to make exploring Uganda easier, smarter, and more exciting. Created by passionate students at Kampala International University.</p>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <div style="text-align: center;">
+                    <i class="fas fa-bullseye glass-card-icon"></i>
+                    <h3 class="glass-card-title">Our Mission</h3>
+                    <p class="glass-card-text">To connect visitors and locals with the rich culture, wildlife, and breathtaking landscapes of Uganda through accessible, modern, and reliable digital tourism solutions.</p>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <div style="text-align: center;">
+                    <i class="fas fa-graduation-cap glass-card-icon"></i>
+                    <h3 class="glass-card-title">Our Story</h3>
+                    <p class="glass-card-text">Born from teamwork, innovation, and love for Uganda's natural beauty. What started as a classroom project has grown into a vision for the future of digital tourism in Uganda.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="templates/about.html" class="cta-button">
+                <i class="fas fa-info-circle"></i> Learn More About Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="container">
+        <div class="section-header">
+            <h2>Featured Destinations</h2>
+            <p>Discover the most popular and breathtaking places in Uganda</p>
+        </div>
+        
+        <div class="destinations-grid">
+            <div class="destination-card glass-card fade-in-up">
+                <div style="width: 100%; height: 250px; position: relative; overflow: hidden;">
+                    <img src="gorilla.jpg" alt="Mountain Gorilla in Bwindi Impenetrable National Park" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-name">Bwindi Impenetrable National Park</h3>
+                    <p class="destination-location">
+                        <i class="fas fa-map-marker-alt"></i> Southwestern Uganda
+                    </p>
+                    <p class="destination-description">Home to half of the world's remaining mountain gorillas. Experience the thrill of gorilla trekking in this UNESCO World Heritage Site.</p>
+                    
+                    <div class="destination-features">
+                        <span class="feature-tag">Gorilla Trekking</span>
+                        <span class="feature-tag">Bird Watching</span>
+                        <span class="feature-tag">Hiking</span>
+                    </div>
+                    
+                    <div class="destination-footer">
+                        <div class="destination-price">$700</div>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                        <i class="fas fa-eye"></i> View Details
+                    </button>
+                </div>
+            </div>
+
+            <div class="destination-card glass-card fade-in-up">
+                <div style="width: 100%; height: 250px; position: relative; overflow: hidden;">
+                    <img src="waterfall.jpg" alt="Murchison Falls - Spectacular Waterfall in Uganda" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-name">Murchison Falls National Park</h3>
+                    <p class="destination-location">
+                        <i class="fas fa-map-marker-alt"></i> Northwestern Uganda
+                    </p>
+                    <p class="destination-description">Uganda's largest national park with spectacular waterfalls and diverse wildlife including the Big Five.</p>
+                    
+                    <div class="destination-features">
+                        <span class="feature-tag">Game Drives</span>
+                        <span class="feature-tag">Boat Cruises</span>
+                        <span class="feature-tag">Safari</span>
+                    </div>
+                    
+                    <div class="destination-footer">
+                        <div class="destination-price">$500</div>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                        <i class="fas fa-eye"></i> View Details
+                    </button>
+                </div>
+            </div>
+
+            <div class="destination-card glass-card fade-in-up">
+                <div style="width: 100%; height: 250px; position: relative; overflow: hidden;">
+                    <img src="lions.jpg" alt="Tree-climbing Lion in Queen Elizabeth National Park" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-name">Queen Elizabeth National Park</h3>
+                    <p class="destination-location">
+                        <i class="fas fa-map-marker-alt"></i> Western Uganda
+                    </p>
+                    <p class="destination-description">Diverse wildlife and stunning landscapes including the famous tree-climbing lions.</p>
+                    
+                    <div class="destination-features">
+                        <span class="feature-tag">Tree Climbing Lions</span>
+                        <span class="feature-tag">Chimpanzee Tracking</span>
+                        <span class="feature-tag">Boat Safari</span>
+                    </div>
+                    
+                    <div class="destination-footer">
+                        <div class="destination-price">$450</div>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                        <i class="fas fa-eye"></i> View Details
+                    </button>
+                </div>
+            </div>
+
+            <div class="destination-card glass-card fade-in-up">
+                <div style="width: 100%; height: 250px; position: relative; overflow: hidden;">
+                    <img src="C:\Users\HP ELITEBOOK 840\Desktop\UgandaGuide\static\images\giraffe.jpg" alt="Giraffe at Uganda Wildlife Conservation Education Centre - Entebbe Zoo" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-name">Uganda Wildlife Conservation Education Centre – Entebbe Zoo</h3>
+                    <p class="destination-location">
+                        <i class="fas fa-map-marker-alt"></i> Entebbe, Wakiso District, Uganda
+                    </p>
+                    <p class="destination-description">A leading conservation and education centre where visitors can experience Uganda's diverse wildlife up close, including lions, elephants, giraffes, and chimpanzees, while learning about conservation efforts.</p>
+                    
+                    <div class="destination-features">
+                        <span class="feature-tag">Wildlife Education</span>
+                        <span class="feature-tag">Conservation Tours</span>
+                        <span class="feature-tag">Animal Encounters</span>
+                    </div>
+                    
+                    <div class="destination-footer">
+                        <div class="destination-price">$25</div>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.3</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                        <i class="fas fa-eye"></i> View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Uganda Guide -->
+    <section class="container">
+        <div class="section-header">
+            <h2>Why Choose Uganda Guide?</h2>
+            <p>We make your Ugandan adventure unforgettable</p>
+        </div>
+        
+        <div class="destinations-grid">
+            <div class="glass-card">
+                <div style="text-align: center;">
+                    <i class="fas fa-mountain glass-card-icon"></i>
+                    <h3 class="glass-card-title">Expert Local Knowledge</h3>
+                    <p class="glass-card-text">Our team knows Uganda inside and out, ensuring you experience the best the country has to offer.</p>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <div style="text-align: center;">
+                    <i class="fas fa-shield-alt glass-card-icon"></i>
+                    <h3 class="glass-card-title">Safe & Secure</h3>
+                    <p class="glass-card-text">Your safety is our priority. We work with certified guides and trusted partners.</p>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <div style="text-align: center;">
+                    <i class="fas fa-heart glass-card-icon"></i>
+                    <h3 class="glass-card-title">Memorable Experiences</h3>
+                    <p class="glass-card-text">Create lasting memories with our carefully curated experiences and personalized service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="container">
+        <div class="glass-card statistics-card">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                <div>
+                    <h3 class="stat-number">500+</h3>
+                    <p class="stat-label">Happy Travelers</p>
+                </div>
+                <div>
+                    <h3 class="stat-number">50+</h3>
+                    <p class="stat-label">Destinations</p>
+                </div>
+                <div>
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label">Satisfaction Rate</p>
+                </div>
+                <div>
+                    <h3 class="stat-number">24/7</h3>
+                    <p class="stat-label">Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-mountain"></i> Uganda Guide</h3>
+                    <p>Discover the beauty and diversity of Uganda, the Pearl of Africa. From mountain gorillas to stunning waterfalls, experience unforgettable adventures.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#destinations">Destinations</a></p>
+                    <p><a href="#about">About Us</a></p>
+                    <p><a href="#contact">Contact</a></p>
+                    <p><a href="#bookings">My Bookings</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <p><a href="#wildlife">Wildlife</a></p>
+                    <p><a href="#nature">Nature</a></p>
+                    <p><a href="#culture">Culture</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +256 700 000 000</p>
+                    <p><i class="fas fa-envelope"></i> info@ugandaguide.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Kampala, Uganda</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Uganda Guide. All rights reserved. | Made with <i class="fas fa-heart" style="color: var(--accent-2);"></i> for Uganda</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="static/js/main.js"></script>
+</body>
+</html>

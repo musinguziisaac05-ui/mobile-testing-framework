@@ -1,0 +1,15 @@
+# Copy this file to .env and fill in your actual values
+
+# Supabase Configuration
+SUPABASE_URL=your_supabase_project_url_here
+SUPABASE_KEY=your_supabase_anon_key_here
+
+# Flask Configuration
+SECRET_KEY=your_secret_key_here
+
+# Example:
+# SUPABASE_URL=https://your-project.supabase.co
+# SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+# SECRET_KEY=your-super-secret-key-here
+
+

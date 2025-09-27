@@ -1,0 +1,94 @@
+{
+  "name": "mobile-testing-framework",
+  "version": "1.0.0",
+  "description": "Professional mobile testing framework for iOS and Android",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:ios": "jest --testPathPattern=ios",
+    "test:android": "jest --testPathPattern=android",
+    "test:parallel": "jest --maxWorkers=4",
+    "test:watch": "jest --watch",
+    "setup": "node scripts/setup.js",
+    "install-drivers": "node scripts/install-drivers.js",
+    "doctor": "node scripts/doctor.js",
+    "clean:sessions": "node scripts/clean-sessions.js",
+    "report:open": "open reports/html-report/index.html",
+    "report:allure": "allure generate reports/allure-results --clean -o reports/allure-report",
+    "report:serve": "allure serve reports/allure-results",
+    "lint": "eslint . --fix",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "mobile testing",
+    "appium",
+    "ios testing",
+    "android testing",
+    "automation",
+    "selenium",
+    "webdriver"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "dependencies": {
+    "appium": "^2.0.0",
+    "webdriverio": "^8.0.0",
+    "appium-uiautomator2-driver": "^2.0.0",
+    "appium-xcuitest-driver": "^4.0.0",
+    "@wdio/cli": "^8.0.0",
+    "@wdio/local-runner": "^8.0.0",
+    "@wdio/mocha-framework": "^8.0.0",
+    "@wdio/spec-reporter": "^8.0.0",
+    "jest": "^29.0.0",
+    "allure-commandline": "^2.20.0",
+    "allure-jest": "^2.0.0",
+    "dotenv": "^16.0.0",
+    "sharp": "^0.32.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@types/node": "^18.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^8.0.0",
+    "eslint-plugin-jest": "^27.0.0",
+    "prettier": "^2.8.0",
+    "husky": "^8.0.0",
+    "lint-staged": "^13.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/[username]/mobile-testing-framework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/[username]/mobile-testing-framework/issues"
+  },
+  "homepage": "https://github.com/[username]/mobile-testing-framework#readme",
+  "jest": {
+    "testEnvironment": "node",
+    "setupFilesAfterEnv": ["<rootDir>/config/jest.setup.js"],
+    "testMatch": ["**/tests/**/*.test.js"],
+    "collectCoverageFrom": [
+      "utils/**/*.js",
+      "page-objects/**/*.js",
+      "!**/node_modules/**"
+    ],
+    "reporters": [
+      "default",
+      ["allure-jest/reporter", {
+        "resultsDir": "reports/allure-results"
+      }]
+    ]
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.js": ["eslint --fix", "prettier --write"]
+  }
+}
